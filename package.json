@@ -1,0 +1,19 @@
+{
+    "name": "nodejs-os-delegation-playground",
+    "version": "1.0.0",
+    "description": "Professional demos for understanding Node.js OS delegation and async handling",
+    "main": "README.md",
+    "scripts": {
+      "start:http": "node codes/http-server.js",
+      "start:tcp": "node codes/tcp-echo-server.js",
+      "demo:fs:saturation": "node codes/fs-threadpool-saturation.js",
+      "demo:fs:stream": "node codes/fs-stream-vs-readfile.js",
+      "demo:http:timing": "node codes/http-client-timing.js",
+      "demo:tcp:stress": "node codes/tcp-client-stress.js"
+    },
+    "engines": {
+      "node": ">=18.0.0"
+    },
+    "license": "MIT"
+  }
+  
